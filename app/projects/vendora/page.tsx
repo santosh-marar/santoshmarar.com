@@ -64,7 +64,7 @@ export default function Vendora() {
         <div className="mt-4">
           <h4 className="pt-2 font-semibold text-lg">Tech Stack</h4>
           <p className="font-medium text-base text-muted-foreground">
-            Typescript, Nextjs, TRPC, PotgresSQL, Prisma, Tailwind CSS, NextAuth
+            Typescript, Nextjs, PotgresSQL, Prisma, Tailwind CSS, NextAuth
           </p>
         </div>
 
